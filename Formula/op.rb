@@ -1,26 +1,26 @@
 class Op < Formula
   desc "OpenPencil command-line tool"
   homepage "https://github.com/zseven-w/openpencil"
-  version "0.9.1"
+  version "0.9.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/zseven-w/openpencil/releases/download/v#{version}/op-cli-macos-aarch64.tar.gz"
-      sha256 "53f5653ea32edbc4b51fa1461260084777012446ee2f42bbb92fd196b67ac263"
+      sha256 "20e0484a0e3d0e5e94f017504e742c3ce7465a390e1fa1829548fb3383a25eaa"
     else
       url "https://github.com/zseven-w/openpencil/releases/download/v#{version}/op-cli-macos-x86_64.tar.gz"
-      sha256 "5ff945be9e2291142af0b9b3824746b891de88f0417a11d08175db6146559e83"
+      sha256 "f9f9faa1a120bf481d2f4d83144b3591484f95c795e4fbdcdec267c8228d42e6"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/zseven-w/openpencil/releases/download/v#{version}/op-cli-linux-aarch64.tar.gz"
-      sha256 "fd3f6eb8f09722cd43e9a080e92436e619b28df6de1947a67772d852cfa486f8"
+      sha256 "7d755f1385c83e7ae5aa0661ea21c7a9dcb2191db4d7c53b18aac3eb5bcd04be"
     else
       url "https://github.com/zseven-w/openpencil/releases/download/v#{version}/op-cli-linux-x86_64.tar.gz"
-      sha256 "a7a7b5f8b0a12a1e2a2112fb63b797dc54b0618a0cced88e3fbcff3f60519dff"
+      sha256 "85920a0e03e3b23774153c5a4a2ae946d935501b55b4f5dbef752152155dbb05"
     end
   end
 

@@ -1,12 +1,12 @@
 cask "openpencil" do
-  version "0.9.1"
+  version "0.9.4"
 
   on_arm do
-    sha256 "9404f925370736c705d8f85e528470ec9ffe32a8227258e95b59282cf170f37a"
+    sha256 "02a79f6bce3d75cf53486ed199456952ab608a2f0031ab80b3c0349643549fe9"
     url "https://github.com/zseven-w/openpencil/releases/download/v#{version}/OpenPencil-#{version}-arm64-mac.dmg"
   end
   on_intel do
-    sha256 "3240bdc21ba690dd8f3f8568285d162fb60ee1428a94b8fcaf2af7f9b150e807"
+    sha256 "ed43b04372efcb4345ced9edef850553f7f6680d948fa01e690c82e1889cc179"
     url "https://github.com/zseven-w/openpencil/releases/download/v#{version}/OpenPencil-#{version}-x64-mac.dmg"
   end
 
