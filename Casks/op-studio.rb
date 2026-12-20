@@ -1,12 +1,12 @@
 cask "op-studio" do
-  version "0.9.4"
+  version "0.10.0"
 
   on_arm do
-    sha256 "02a79f6bce3d75cf53486ed199456952ab608a2f0031ab80b3c0349643549fe9"
+    sha256 "fb50c8159aa9360c0d53dcae2a31d827adc3a90d8bc1eff575f195659f0f896f"
     url "https://github.com/zseven-w/op-studio/releases/download/v#{version}/OpenPencil-#{version}-arm64-mac.dmg"
   end
   on_intel do
-    sha256 "ed43b04372efcb4345ced9edef850553f7f6680d948fa01e690c82e1889cc179"
+    sha256 "23cceaba7b186c3d58ecb48ace0537487804b2450bf0fa49da83d9af4749cee6"
     url "https://github.com/zseven-w/op-studio/releases/download/v#{version}/OpenPencil-#{version}-x64-mac.dmg"
   end
 
@@ -14,7 +14,7 @@ cask "op-studio" do
   desc "Vector design, prototyping and 3D modelling tool"
   homepage "https://github.com/zseven-w/op-studio"
 
-  app "OpenPencil.app", target: "OP Studio.app"
+  app "OP Studio.app"
 
   zap trash: [
     "~/Library/Application Support/OpenPencil",

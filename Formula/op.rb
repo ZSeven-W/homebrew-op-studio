@@ -1,26 +1,26 @@
 class Op < Formula
   desc "OP Studio command-line tool"
   homepage "https://github.com/zseven-w/op-studio"
-  version "0.9.4"
+  version "0.10.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/zseven-w/op-studio/releases/download/v#{version}/op-cli-macos-aarch64.tar.gz"
-      sha256 "20e0484a0e3d0e5e94f017504e742c3ce7465a390e1fa1829548fb3383a25eaa"
+      sha256 "0829a4856b251d083723c7b92a8af38eb5bf25fb8115227c5f0e66fa124c4b35"
     else
       url "https://github.com/zseven-w/op-studio/releases/download/v#{version}/op-cli-macos-x86_64.tar.gz"
-      sha256 "f9f9faa1a120bf481d2f4d83144b3591484f95c795e4fbdcdec267c8228d42e6"
+      sha256 "3675898b948783fdb82d1206d1a71005f9814732d06746fda1dfed2f661a2e0a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/zseven-w/op-studio/releases/download/v#{version}/op-cli-linux-aarch64.tar.gz"
-      sha256 "7d755f1385c83e7ae5aa0661ea21c7a9dcb2191db4d7c53b18aac3eb5bcd04be"
+      sha256 "4039728d93bae293c0c5ff8dd95e49da6e04864f0975133b19b2c4988d186b3b"
     else
       url "https://github.com/zseven-w/op-studio/releases/download/v#{version}/op-cli-linux-x86_64.tar.gz"
-      sha256 "85920a0e03e3b23774153c5a4a2ae946d935501b55b4f5dbef752152155dbb05"
+      sha256 "d3f50e856f667db5e2f869c4dfcecdb773644650918c55bc1cd6272a87bbbb7c"
     end
   end
 
