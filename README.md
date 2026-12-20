@@ -1,43 +1,36 @@
-# Homebrew Tap for OpenPencil
+# OP Studio · Homebrew
 
-Official Homebrew tap for installing OpenPencil on macOS.
-
-This repository contains the Homebrew cask used to distribute OpenPencil, the open-source AI-native vector design tool from ZSeven-W.
+The [OP Studio](https://github.com/ZSeven-W/op-studio) project maintains this tap. It provides the macOS app and the standalone `op` command for macOS and Linux.
 
 ## Install
 
 ```bash
-brew tap zseven-w/openpencil
-brew install --cask openpencil
+brew tap zseven-w/op-studio
+brew trust --tap zseven-w/op-studio
+brew install --cask zseven-w/op-studio/op-studio
+open -a "OP Studio"
+```
+
+Install the command-line tool separately if needed.
+
+```bash
+brew install zseven-w/op-studio/op
+op --version
 ```
 
 ## Upgrade
 
 ```bash
-brew upgrade --cask openpencil
+brew update
+brew upgrade --cask zseven-w/op-studio/op-studio
+brew upgrade zseven-w/op-studio/op
 ```
 
 ## Uninstall
 
 ```bash
-brew uninstall --cask openpencil
+brew uninstall --cask zseven-w/op-studio/op-studio
+brew uninstall zseven-w/op-studio/op
 ```
 
-## Verify
-
-After installation, launch OpenPencil from Applications or with:
-
-```bash
-open -a OpenPencil
-```
-
-## About OpenPencil
-
-OpenPencil is a design-as-code canvas for turning prompts into live UI. Learn more here:
-
-- Main repo: https://github.com/ZSeven-W/openpencil
-- Website: https://op.zseven.tech
-
-## License
-
-The tap formulae in this repository follow the licensing of their packaged artifacts and repository contents.
+The tap follows the licences of its packaged software and repository contents.
