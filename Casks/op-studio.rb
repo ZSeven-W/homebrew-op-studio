@@ -1,12 +1,12 @@
 cask "op-studio" do
-  version "0.10.2"
+  version "0.11.0"
 
   on_arm do
-    sha256 "3bb3149367d84e8edd505cfdd0146422db835acd3e3616a17af4c6657859e059"
+    sha256 "387e64a3c26c2900d49730e2ee577a67ea00a06c5585b04c57bef77abb4c17c7"
     url "https://github.com/zseven-w/op-studio/releases/download/v#{version}/OpenPencil-#{version}-arm64-mac.dmg"
   end
   on_intel do
-    sha256 "1aec541d67590fb6665e8d837855d7771272600bb4455211a1fc0817cda6e45d"
+    sha256 "7096d3dceffc114c8a6be3d8366ad7fd4c922c362f55caec67045f18d6ad9b54"
     url "https://github.com/zseven-w/op-studio/releases/download/v#{version}/OpenPencil-#{version}-x64-mac.dmg"
   end
 
